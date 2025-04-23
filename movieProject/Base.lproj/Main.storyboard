@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="movieProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="ceZ-VO-Ca3">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="852" id="F4H-Pl-8cR"/>
+                                </constraints>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="MovieCell" rowHeight="346" id="vHu-17-Ukz" customClass="CuostomTableViewCell" customModule="movieProject" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="346"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="vHu-17-Ukz" id="TCU-xv-Gqh">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="346"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yT6-3w-wYW">
+                                                    <rect key="frame" x="42" y="11" width="285" height="147"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fBa-xy-DfF">
+                                                    <rect key="frame" x="35" y="271" width="323" height="60"/>
+                                                    <color key="backgroundColor" systemColor="systemCyanColor"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="300" id="mq3-8F-RuK"/>
+                                                        <constraint firstAttribute="height" constant="60" id="zWH-Ba-f6y"/>
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" ambiguous="YES" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Movie name:" borderStyle="roundedRect" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Ew1-vh-Stl">
+                                                    <rect key="frame" x="20" y="199" width="149" height="45"/>
+                                                    <color key="backgroundColor" systemColor="systemYellowColor"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="31"/>
+                                                    <textInputTraits key="textInputTraits"/>
+                                                </textField>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="fBa-xy-DfF" firstAttribute="leading" secondItem="TCU-xv-Gqh" secondAttribute="leading" constant="35" id="3mK-kZ-pZ6"/>
+                                                <constraint firstAttribute="bottom" secondItem="fBa-xy-DfF" secondAttribute="bottom" constant="10" id="4W6-il-HFq"/>
+                                                <constraint firstItem="fBa-xy-DfF" firstAttribute="top" secondItem="Ew1-vh-Stl" secondAttribute="bottom" constant="60" id="4yx-aa-Wew"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="fBa-xy-DfF" secondAttribute="bottom" constant="26" id="Bs1-UD-dZF"/>
+                                                <constraint firstItem="fBa-xy-DfF" firstAttribute="leading" secondItem="TCU-xv-Gqh" secondAttribute="leadingMargin" id="CNv-83-ar1"/>
+                                                <constraint firstAttribute="trailing" secondItem="fBa-xy-DfF" secondAttribute="trailing" constant="35" id="IkJ-Ok-VuR"/>
+                                                <constraint firstAttribute="bottom" secondItem="fBa-xy-DfF" secondAttribute="bottom" constant="15" id="LTs-up-4vE"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="fBa-xy-DfF" secondAttribute="bottom" constant="19" id="RxN-K1-tqt"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="fBa-xy-DfF" secondAttribute="bottom" constant="30" id="Tg7-Wu-iHs"/>
+                                                <constraint firstItem="fBa-xy-DfF" firstAttribute="leading" secondItem="TCU-xv-Gqh" secondAttribute="leading" id="eR1-LY-Fl4"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="fBa-xy-DfF" secondAttribute="bottom" constant="27" id="gPs-5m-EpP"/>
+                                                <constraint firstItem="fBa-xy-DfF" firstAttribute="leading" secondItem="TCU-xv-Gqh" secondAttribute="leading" constant="35" id="hxi-k1-smg"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="nameMoviLabel" destination="fBa-xy-DfF" id="Jgl-1q-eP8"/>
+                                            <outlet property="posterMovieImageView" destination="yT6-3w-wYW" id="ikR-so-SGe"/>
+                                            <segue destination="xu7-9Q-r8F" kind="show" identifier="ShowMovieDetail" id="f4u-Fu-cZ9"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ceZ-VO-Ca3" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="WzZ-i3-qKo"/>
+                            <constraint firstItem="ceZ-VO-Ca3" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="a11-5B-Stj"/>
+                            <constraint firstItem="ceZ-VO-Ca3" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="aZW-Cq-aLf"/>
+                            <constraint firstAttribute="bottom" secondItem="ceZ-VO-Ca3" secondAttribute="bottom" id="zke-TO-yRp"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tableView" destination="ceZ-VO-Ca3" id="JZo-gO-ji0"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="101.5267175572519" y="3.5211267605633805"/>
+        </scene>
+        <!--Movie Detail View Controller-->
+        <scene sceneID="U4k-6U-29O">
+            <objects>
+                <viewController id="xu7-9Q-r8F" customClass="MovieDetailViewController" customModule="movieProject" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="OJg-oV-vJl">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="842"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="PrJ-nz-fgd">
+                                <rect key="frame" x="25" y="0.0" width="358.66666666666669" height="285"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="movie Name:" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0AW-4R-g1d">
+                                <rect key="frame" x="0.0" y="305" width="130" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="130" id="L1y-eJ-ybz"/>
+                                    <constraint firstAttribute="width" constant="130" id="Pnh-oI-lir"/>
+                                    <constraint firstAttribute="height" constant="30" id="TWE-W5-k9y"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="50" id="xYI-Qe-RU6"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1KX-lw-iSv">
+                                <rect key="frame" x="170" y="305" width="233.66666666666663" height="35"/>
+                                <color key="backgroundColor" systemColor="systemYellowColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="60" id="cXf-YX-x2I"/>
+                                    <constraint firstAttribute="width" constant="233.66999999999999" id="yl6-KN-1u5"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Publication Date:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DaV-lK-Ie4">
+                                <rect key="frame" x="10" y="380" width="148" height="71"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="148" id="iRt-j4-jTh"/>
+                                    <constraint firstAttribute="height" constant="35" id="v2L-eG-tI0"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vhX-Uj-Yv1">
+                                <rect key="frame" x="166" y="380" width="232.66666666666663" height="52"/>
+                                <color key="backgroundColor" systemColor="systemYellowColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="280" id="5it-6d-Q2b"/>
+                                    <constraint firstAttribute="height" constant="70" id="B7j-xk-MoY"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Movie Description:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DY3-Ym-ig9">
+                                <rect key="frame" x="10" y="480" width="298.66666666666669" height="46"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="27"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O6e-fJ-j8Z">
+                                <rect key="frame" x="10" y="534" width="388.66666666666669" height="283"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Mfo-x5-kZK"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="DaV-lK-Ie4" firstAttribute="top" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="40" id="1E3-cH-qDa"/>
+                            <constraint firstItem="PrJ-nz-fgd" firstAttribute="top" secondItem="Mfo-x5-kZK" secondAttribute="top" constant="8" id="23T-tg-Xfw"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="20" id="2g8-s2-O7y"/>
+                            <constraint firstItem="DaV-lK-Ie4" firstAttribute="top" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="81" id="3Iq-wN-aoc"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" constant="30" id="3Lq-xz-9f5"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="532" id="3RD-4j-olx"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="DY3-Ym-ig9" secondAttribute="bottom" constant="316" id="3eD-Kz-OlM"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="46X-oA-FF6"/>
+                            <constraint firstItem="DY3-Ym-ig9" firstAttribute="top" secondItem="DaV-lK-Ie4" secondAttribute="bottom" constant="20" id="6Hr-2L-Pn3"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="vhX-Uj-Yv1" secondAttribute="bottom" constant="410" id="8Nc-rg-aMv"/>
+                            <constraint firstItem="DaV-lK-Ie4" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="9rx-zU-zoH"/>
+                            <constraint firstItem="DY3-Ym-ig9" firstAttribute="top" secondItem="DaV-lK-Ie4" secondAttribute="bottom" constant="29" id="AIn-sk-EtO"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="8" id="CPr-Zf-js5"/>
+                            <constraint firstItem="O6e-fJ-j8Z" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="D46-26-9hi"/>
+                            <constraint firstItem="DY3-Ym-ig9" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="DJp-AH-04B"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" id="EAK-U0-6FK"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="El7-gz-LEb"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="DY3-Ym-ig9" secondAttribute="trailing" constant="200" id="IJa-Oi-m8O"/>
+                            <constraint firstItem="vhX-Uj-Yv1" firstAttribute="top" secondItem="1KX-lw-iSv" secondAttribute="bottom" constant="40" id="Ibg-LG-400"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="20" id="Ipk-mc-F3X"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="DaV-lK-Ie4" secondAttribute="bottom" constant="391" id="J5S-oI-2zv"/>
+                            <constraint firstItem="DY3-Ym-ig9" firstAttribute="top" secondItem="DaV-lK-Ie4" secondAttribute="bottom" constant="29" id="MrA-6V-qlA"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" constant="10" id="Mum-ki-yF9"/>
+                            <constraint firstItem="PrJ-nz-fgd" firstAttribute="top" secondItem="Mfo-x5-kZK" secondAttribute="top" id="PEn-c1-ur3"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="1KX-lw-iSv" secondAttribute="bottom" constant="502" id="Paa-HG-bJc"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="532" id="Rac-pH-L5D"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="20" id="SAY-qk-g4U"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="1KX-lw-iSv" secondAttribute="trailing" constant="5" id="Td1-7v-3xG"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="532" id="Uzy-LA-Ppp"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" id="V0V-TY-yMq"/>
+                            <constraint firstItem="DY3-Ym-ig9" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="Vbf-pl-d4i"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="1KX-lw-iSv" secondAttribute="trailing" constant="5" id="VtU-dH-JJM"/>
+                            <constraint firstItem="PrJ-nz-fgd" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="25" id="WGG-9B-65W"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="vhX-Uj-Yv1" secondAttribute="trailing" constant="10" id="XLj-49-l3g"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="20" id="XdB-P0-2YJ"/>
+                            <constraint firstItem="vhX-Uj-Yv1" firstAttribute="leading" secondItem="DaV-lK-Ie4" secondAttribute="trailing" constant="8" symbolic="YES" id="XdX-OP-PDD"/>
+                            <constraint firstItem="DaV-lK-Ie4" firstAttribute="top" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="45" id="YKu-h6-xr2"/>
+                            <constraint firstItem="vhX-Uj-Yv1" firstAttribute="top" secondItem="1KX-lw-iSv" secondAttribute="bottom" constant="40" id="ZXH-I0-cxf"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="5" id="aaK-Ec-ziL"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" constant="100" id="acl-PT-QHp"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" id="asP-CN-Dtp"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="b21-eZ-bzM"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="O6e-fJ-j8Z" secondAttribute="bottom" constant="25" id="eZC-14-blo"/>
+                            <constraint firstItem="vhX-Uj-Yv1" firstAttribute="leading" secondItem="DaV-lK-Ie4" secondAttribute="trailing" constant="8" symbolic="YES" id="fWU-nY-fwS"/>
+                            <constraint firstItem="O6e-fJ-j8Z" firstAttribute="top" secondItem="DY3-Ym-ig9" secondAttribute="bottom" constant="8" symbolic="YES" id="hN1-7B-lYH"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="20" id="hNJ-gC-me6"/>
+                            <constraint firstItem="vhX-Uj-Yv1" firstAttribute="leading" secondItem="DaV-lK-Ie4" secondAttribute="trailing" constant="8" symbolic="YES" id="hpc-Lg-TKZ"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="bottom" secondItem="DY3-Ym-ig9" secondAttribute="bottom" constant="316" id="hyt-ks-KTV"/>
+                            <constraint firstItem="DaV-lK-Ie4" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" constant="10" id="i8T-Ko-3gh"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="PrJ-nz-fgd" secondAttribute="trailing" constant="25" id="lkZ-cX-On7"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="1KX-lw-iSv" secondAttribute="trailing" id="lsg-NS-S5x"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" id="lzl-IC-wQJ"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="O6e-fJ-j8Z" secondAttribute="trailing" constant="10" id="mLv-Bu-E37"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="1KX-lw-iSv" secondAttribute="trailing" id="npc-e1-N5J"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="0AW-4R-g1d" secondAttribute="trailing" constant="278.67000000000002" id="qMc-en-4aR"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="leading" secondItem="0AW-4R-g1d" secondAttribute="trailing" constant="40" id="qjl-nq-7c6"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="25" id="tS7-rp-PT2"/>
+                            <constraint firstItem="Mfo-x5-kZK" firstAttribute="trailing" secondItem="DY3-Ym-ig9" secondAttribute="trailing" constant="100" id="udi-V0-Lf6"/>
+                            <constraint firstItem="1KX-lw-iSv" firstAttribute="top" secondItem="PrJ-nz-fgd" secondAttribute="bottom" constant="20" id="wXB-oZ-tB1"/>
+                            <constraint firstItem="0AW-4R-g1d" firstAttribute="leading" secondItem="Mfo-x5-kZK" secondAttribute="leading" id="wk2-bI-AXS"/>
+                            <constraint firstItem="vhX-Uj-Yv1" firstAttribute="top" secondItem="0AW-4R-g1d" secondAttribute="bottom" constant="45" id="zoY-Tl-FiA"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="fBX-nr-Yn2"/>
+                    <connections>
+                        <outlet property="MovieDescriptionLabel" destination="O6e-fJ-j8Z" id="9tl-ke-zKo"/>
+                        <outlet property="PublicationDateLabel" destination="vhX-Uj-Yv1" id="wkc-wM-CAV"/>
+                        <outlet property="movieTittleLabel" destination="1KX-lw-iSv" id="hBK-nM-bvE"/>
+                        <outlet property="posterImageView" destination="PrJ-nz-fgd" id="WRf-UR-M4U"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IsX-Kq-Xll" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="910.68702290076328" y="-13.380281690140846"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemCyanColor">
+            <color red="0.1960784314" green="0.67843137249999996" blue="0.90196078430000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
